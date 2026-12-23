@@ -14,6 +14,8 @@
 ---
 <!-- LIANGSHUYUAN:BADGE:END -->
 
+简体中文 | [English](README.en.md)
+
 #A股定增折价解禁 Alpha / A-Share Placement Discount Alpha
 
 ## 项目概述 / Overview
@@ -84,3 +86,14 @@ python scripts/backtest.py --start-date 20250101 --end-date 20260701 --period 20
 3. time_weight > 0 · Effective window only
 4. 排除 ST/*ST · Exclude ST stocks
 5. 排除交易状态异常 · Exclude abnormal trading status
+
+## 风险边界、社区声明与开源协议
+
+- **数据来源**：A-share private placement issuance records, lockup unlock schedules, and daily equity prices from PandaData.
+- **核心假设**：Placement pricing and unlock dates are point-in-time accurate; post-unlock excess returns are evaluated net of assumed A-share fees.
+- **关键参数**：Discount rate quantiles, pre/post-unlock observation windows, liquidity filters, and rebalance horizons in `开发产物/scripts/`.
+- **适用限制**：Private placement regulatory regimes (e.g., CSRC refinancing rule revisions) shift discount distributions and market reactions across cycles.
+- **风险边界**：Small-cap or thinly traded placement stocks carry elevated liquidity, suspension, and governance risk; research metrics do not represent live tradable returns.
+- **非投资建议声明**：本仓库内容仅用于量化研究与教育学习，**不构成任何投资建议**、交易要约或收益承诺；历史回测与样本研究不代表未来表现。
+- **社区项目状态**：本项目由量枢院（PandaAI 生态下的 AI 量化研究共创社区，非 QuantSkills 下属机构）成员 **易斋** 共创贡献，属于 QuantSkills 社区项目（Community Project），未宣称获得 QuantSkills 官方认证或背书。
+- **开源协议**：本项目采用 [GNU GPL-3.0-only](LICENSE) 开源协议。
